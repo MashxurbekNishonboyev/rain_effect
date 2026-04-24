@@ -1,0 +1,16 @@
+*{
+    background-color: rgb(7, 7, 31);
+}
+.fa-droplet{
+    color: #fff;
+    animation: fall 1s  forwards;
+    top: -20px;
+    position: absolute;
+    font-size:8px;
+
+}
+@keyframes fall{
+    to{
+        transform: translateY(105vh);
+    }
+}
